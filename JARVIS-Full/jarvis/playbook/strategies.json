@@ -1,0 +1,3189 @@
+{
+ "made": "2026-11-11",
+ "summary": {
+  "entries": 32430,
+  "entry_types": 50,
+  "filters": 36,
+  "judged": 58202,
+  "chosen": 552,
+  "chosen_positive_later": 0.955,
+  "all_positive_later": 0.605,
+  "luck_chosen": 448.5,
+  "luck_proven": 6.333333333333333,
+  "luck_simple": 8.833333333333334,
+  "luck_edges": 6.5,
+  "luck_edges_held": 1.3333333333333333,
+  "edges": 16,
+  "edges_held": 11,
+  "simple": 11,
+  "data_from": "2022-08-01",
+  "data_to": "2026-11-03"
+ },
+ "filters": {
+  "strong": "daily trend strength 1.75 or more on the trade's side",
+  "trend1": "daily trend strength 1.0 or more on the trade's side",
+  "with": "daily trend strength 0.5 or more on the trade's side",
+  "against": "against the daily trend",
+  "flat": "daily trend strength under 1 either way",
+  "emas": "daily close and EMA20 both beyond the EMA50 on the trade's side",
+  "yday_with": "yesterday closed in the trade's direction",
+  "yday_against": "yesterday closed against the trade",
+  "vol_high": "daily ATR above 1.1 times its 60-day average",
+  "vol_low": "daily ATR under 0.9 times its 60-day average",
+  "big_day": "the last finished day was bigger than one daily ATR",
+  "small_day": "the last finished day was under 0.7 daily ATRs",
+  "strong_close": "the last finished day closed in the outer 30% of its range on the trade's side",
+  "week_with": "price is beyond this week's open on the trade's side",
+  "h1_with": "H1 price and EMA20 both beyond the H1 EMA50 on the trade's side",
+  "h1_against": "H1 price on the wrong side of its EMA50",
+  "h4_with": "price beyond the H4 EMA50 on the trade's side",
+  "rsi15_high": "M15 RSI above 60 in the trade's direction",
+  "rsi15_low": "M15 RSI under 40 in the trade's direction",
+  "h1rsi_hot": "H1 RSI above 70 in the trade's direction",
+  "h1rsi_mid": "H1 RSI between 50 and 70 in the trade's direction",
+  "h1rsi_cool": "H1 RSI under 50 in the trade's direction",
+  "cheap": "entry in the cheaper half of today's range for that side",
+  "dear": "entry in the dearer half of today's range for that side",
+  "beyond_yday": "price already beyond yesterday's extreme on the trade's side",
+  "inside_yday": "price inside yesterday's range",
+  "day_with": "today already 0.3 daily ATRs in the trade's direction",
+  "day_against": "today 0.3 daily ATRs against the trade",
+  "m15_busy": "M15 ATR above 1.2 times its one-day average",
+  "m15_quiet": "M15 ATR under 0.8 times its one-day average",
+  "near_extreme": "within one daily ATR of the 20-day extreme on the trade's side",
+  "model": "the H1 model leans the trade's way by 0.05 or more",
+  "model_strong": "the H1 model leans the trade's way by 0.10 or more",
+  "buy": "buys only",
+  "sell": "sells only",
+  "not_fri": "Monday to Thursday"
+ },
+ "short": {
+  "strong": "strong daily trend",
+  "trend1": "daily trend 1.0+",
+  "with": "with the daily trend",
+  "against": "against the daily trend",
+  "flat": "flat daily trend",
+  "emas": "daily EMAs aligned",
+  "yday_with": "after a day that closed with it",
+  "yday_against": "after a day that closed against it",
+  "vol_high": "high daily volatility",
+  "vol_low": "low daily volatility",
+  "big_day": "after a big day",
+  "small_day": "after a small day",
+  "strong_close": "after a strong close",
+  "week_with": "beyond the week's open",
+  "h1_with": "H1 trend with it",
+  "h1_against": "H1 against it",
+  "h4_with": "H4 with it",
+  "rsi15_high": "M15 RSI high",
+  "rsi15_low": "M15 RSI low",
+  "h1rsi_hot": "H1 RSI above 70",
+  "h1rsi_mid": "H1 RSI 50 to 70",
+  "h1rsi_cool": "H1 RSI under 50",
+  "cheap": "from the cheap half of the day",
+  "dear": "from the dear half of the day",
+  "beyond_yday": "beyond yesterday's extreme",
+  "inside_yday": "inside yesterday's range",
+  "day_with": "day already moving with it",
+  "day_against": "day moving against it",
+  "m15_busy": "M15 busy",
+  "m15_quiet": "M15 quiet",
+  "near_extreme": "near the 20-day extreme",
+  "model": "H1 model agrees",
+  "model_strong": "H1 model agrees strongly",
+  "buy": "buys only",
+  "sell": "sells only",
+  "not_fri": "Monday to Thursday"
+ },
+ "strategies": [
+  {
+   "code": "LS",
+   "name": "London sweep in New York: from the dear half of the day",
+   "tier": "passed",
+   "base": "London sweep in New York",
+   "bases": [
+    "London sweep in New York"
+   ],
+   "filters": [
+    "dear"
+   ],
+   "live_filters": [
+    "dear"
+   ],
+   "filter_words": [
+    "entry in the dearer half of today's range for that side"
+   ],
+   "when": "12:30 to 16:00 UK",
+   "rule": "New York takes the London high or low and closes back inside. Trade the reversal.",
+   "exit": "Stop just past the sweep, target 2R, out at 21:00 UK.",
+   "before_2025": {
+    "trades": 115,
+    "win": 0.513,
+    "avg_r": 0.16,
+    "total_r": 18.4,
+    "green": 16,
+    "months": 28,
+    "worst_month": -3.3
+   },
+   "y2022_23": {
+    "trades": 70,
+    "win": 0.514,
+    "avg_r": 0.189,
+    "total_r": 13.2,
+    "green": 10,
+    "months": 16,
+    "worst_month": -2.4
+   },
+   "y2024": {
+    "trades": 45,
+    "win": 0.511,
+    "avg_r": 0.115,
+    "total_r": 5.2,
+    "green": 6,
+    "months": 12,
+    "worst_month": -3.3
+   },
+   "after_2025": {
+    "trades": 66,
+    "win": 0.606,
+    "avg_r": 0.305,
+    "total_r": 20.1,
+    "green": 12,
+    "months": 18,
+    "worst_month": -3.4
+   },
+   "by_year": {
+    "2022": 1.5,
+    "2023": 11.7,
+    "2024": 5.2,
+    "2025": 4.8,
+    "2026": 15.3
+   },
+   "live": true,
+   "ring": true,
+   "held": true
+  },
+  {
+   "code": "OR",
+   "name": "New York opening range: near the 20-day extreme",
+   "tier": "passed",
+   "base": "New York opening range",
+   "bases": [
+    "New York opening range"
+   ],
+   "filters": [
+    "near_extreme"
+   ],
+   "live_filters": [
+    "near_extreme"
+   ],
+   "filter_words": [
+    "within one daily ATR of the 20-day extreme on the trade's side"
+   ],
+   "when": "15:00 to 17:00 UK",
+   "rule": "An M15 close outside the 14:30 to 15:00 UK range. Trade the break.",
+   "exit": "Stop at the other side of the range, target 2R, out at 21:00 UK.",
+   "before_2025": {
+    "trades": 168,
+    "win": 0.542,
+    "avg_r": 0.149,
+    "total_r": 25.0,
+    "green": 18,
+    "months": 29,
+    "worst_month": -2.3
+   },
+   "y2022_23": {
+    "trades": 89,
+    "win": 0.539,
+    "avg_r": 0.189,
+    "total_r": 16.8,
+    "green": 11,
+    "months": 17,
+    "worst_month": -2.0
+   },
+   "y2024": {
+    "trades": 79,
+    "win": 0.544,
+    "avg_r": 0.104,
+    "total_r": 8.2,
+    "green": 7,
+    "months": 12,
+    "worst_month": -2.3
+   },
+   "after_2025": {
+    "trades": 128,
+    "win": 0.562,
+    "avg_r": 0.097,
+    "total_r": 12.4,
+    "green": 11,
+    "months": 20,
+    "worst_month": -4.1
+   },
+   "by_year": {
+    "2022": 5.8,
+    "2023": 11.0,
+    "2024": 8.2,
+    "2025": 6.0,
+    "2026": 6.4
+   },
+   "live": true,
+   "ring": true,
+   "held": true
+  },
+  {
+   "code": "EA",
+   "name": "EA strong trend",
+   "tier": "passed",
+   "base": "EA strong trend",
+   "bases": [
+    "Trend slot 15:30",
+    "Trend slot 16:30",
+    "Trend slot 18:00"
+   ],
+   "filters": [],
+   "live_filters": [
+    "strong",
+    "not_fri"
+   ],
+   "filter_words": [],
+   "when": "15:30, 16:30 and 18:00 UK",
+   "rule": "Enter with the daily trend at the bot's own three entry times.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 446,
+    "win": 0.464,
+    "avg_r": 0.221,
+    "total_r": 98.6,
+    "green": 10,
+    "months": 21,
+    "worst_month": -7.1
+   },
+   "y2022_23": {
+    "trades": 209,
+    "win": 0.445,
+    "avg_r": 0.112,
+    "total_r": 23.4,
+    "green": 5,
+    "months": 11,
+    "worst_month": -7.1
+   },
+   "y2024": {
+    "trades": 237,
+    "win": 0.481,
+    "avg_r": 0.317,
+    "total_r": 75.2,
+    "green": 5,
+    "months": 10,
+    "worst_month": -5.9
+   },
+   "after_2025": {
+    "trades": 495,
+    "win": 0.501,
+    "avg_r": 0.407,
+    "total_r": 201.4,
+    "green": 17,
+    "months": 21,
+    "worst_month": -5.5
+   },
+   "by_year": {
+    "2023": 23.4,
+    "2024": 75.2,
+    "2025": 135.3,
+    "2026": 66.1
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "EA+",
+   "name": "EA strong trend: beyond yesterday's extreme",
+   "tier": "passed",
+   "base": "EA strong trend",
+   "bases": [
+    "Trend slot 15:30",
+    "Trend slot 16:30",
+    "Trend slot 18:00"
+   ],
+   "filters": [
+    "beyond_yday"
+   ],
+   "live_filters": [
+    "strong",
+    "not_fri",
+    "beyond_yday"
+   ],
+   "filter_words": [
+    "price already beyond yesterday's extreme on the trade's side"
+   ],
+   "when": "15:30, 16:30 and 18:00 UK",
+   "rule": "Enter with the daily trend at the bot's own three entry times.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 109,
+    "win": 0.587,
+    "avg_r": 0.589,
+    "total_r": 64.2,
+    "green": 12,
+    "months": 15,
+    "worst_month": -2.7
+   },
+   "y2022_23": {
+    "trades": 49,
+    "win": 0.592,
+    "avg_r": 0.485,
+    "total_r": 23.8,
+    "green": 7,
+    "months": 8,
+    "worst_month": -2.5
+   },
+   "y2024": {
+    "trades": 60,
+    "win": 0.583,
+    "avg_r": 0.674,
+    "total_r": 40.4,
+    "green": 5,
+    "months": 7,
+    "worst_month": -2.7
+   },
+   "after_2025": {
+    "trades": 181,
+    "win": 0.547,
+    "avg_r": 0.593,
+    "total_r": 107.3,
+    "green": 13,
+    "months": 18,
+    "worst_month": -8.5
+   },
+   "by_year": {
+    "2023": 23.8,
+    "2024": 40.4,
+    "2025": 97.4,
+    "2026": 9.9
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "TD",
+   "name": "Trend day into the close: daily trend 1.0+",
+   "tier": "promising",
+   "base": "Trend day into the close",
+   "bases": [
+    "Trend day into the close"
+   ],
+   "filters": [
+    "trend1"
+   ],
+   "live_filters": [
+    "trend1"
+   ],
+   "filter_words": [
+    "daily trend strength 1.0 or more on the trade's side"
+   ],
+   "when": "16:15 UK",
+   "rule": "Gold is more than 0.7 daily ATRs from the day's open and in the outer fifth of the day's range. Trade that way.",
+   "exit": "Stop 0.4 daily ATRs, out at 21:00 UK.",
+   "before_2025": {
+    "trades": 32,
+    "win": 0.688,
+    "avg_r": 0.303,
+    "total_r": 9.7,
+    "green": 12,
+    "months": 16,
+    "worst_month": -0.9
+   },
+   "y2022_23": {
+    "trades": 15,
+    "win": 0.667,
+    "avg_r": 0.281,
+    "total_r": 4.2,
+    "green": 7,
+    "months": 9,
+    "worst_month": -0.9
+   },
+   "y2024": {
+    "trades": 17,
+    "win": 0.706,
+    "avg_r": 0.323,
+    "total_r": 5.5,
+    "green": 5,
+    "months": 7,
+    "worst_month": -0.3
+   },
+   "after_2025": {
+    "trades": 45,
+    "win": 0.733,
+    "avg_r": 0.402,
+    "total_r": 18.1,
+    "green": 15,
+    "months": 17,
+    "worst_month": -0.4
+   },
+   "by_year": {
+    "2022": 0.9,
+    "2023": 3.3,
+    "2024": 5.5,
+    "2025": 10.1,
+    "2026": 8.0
+   },
+   "live": true,
+   "ring": true,
+   "held": true
+  },
+  {
+   "code": "ON",
+   "name": "Overnight drift: daily EMAs aligned",
+   "tier": "promising",
+   "base": "Overnight drift",
+   "bases": [
+    "Overnight drift"
+   ],
+   "filters": [
+    "emas"
+   ],
+   "live_filters": [
+    "emas"
+   ],
+   "filter_words": [
+    "daily close and EMA20 both beyond the EMA50 on the trade's side"
+   ],
+   "when": "21:00 UK",
+   "rule": "Buy the 21:00 UK close.",
+   "exit": "Stop half a daily ATR, out at 07:15 UK.",
+   "before_2025": {
+    "trades": 379,
+    "win": 0.554,
+    "avg_r": 0.058,
+    "total_r": 22.1,
+    "green": 15,
+    "months": 24,
+    "worst_month": -4.2
+   },
+   "y2022_23": {
+    "trades": 162,
+    "win": 0.543,
+    "avg_r": 0.055,
+    "total_r": 9.0,
+    "green": 7,
+    "months": 12,
+    "worst_month": -4.2
+   },
+   "y2024": {
+    "trades": 217,
+    "win": 0.562,
+    "avg_r": 0.061,
+    "total_r": 13.2,
+    "green": 8,
+    "months": 12,
+    "worst_month": -1.7
+   },
+   "after_2025": {
+    "trades": 308,
+    "win": 0.536,
+    "avg_r": 0.135,
+    "total_r": 41.5,
+    "green": 12,
+    "months": 17,
+    "worst_month": -3.0
+   },
+   "by_year": {
+    "2022": 5.6,
+    "2023": 3.4,
+    "2024": 13.2,
+    "2025": 26.3,
+    "2026": 15.2
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "SC",
+   "name": "Strong close follow-through: buys only",
+   "tier": "promising",
+   "base": "Strong close follow-through",
+   "bases": [
+    "Strong close follow-through"
+   ],
+   "filters": [
+    "buy"
+   ],
+   "live_filters": [
+    "buy"
+   ],
+   "filter_words": [
+    "buys only"
+   ],
+   "when": "21:00 UK",
+   "rule": "A day bigger than one daily ATR that closes in the outer 15% of its range. Trade that way.",
+   "exit": "Stop one daily ATR, out at 21:00 UK the next day.",
+   "before_2025": {
+    "trades": 64,
+    "win": 0.516,
+    "avg_r": 0.082,
+    "total_r": 5.2,
+    "green": 14,
+    "months": 25,
+    "worst_month": -1.6
+   },
+   "y2022_23": {
+    "trades": 36,
+    "win": 0.5,
+    "avg_r": 0.056,
+    "total_r": 2.0,
+    "green": 9,
+    "months": 15,
+    "worst_month": -1.2
+   },
+   "y2024": {
+    "trades": 28,
+    "win": 0.536,
+    "avg_r": 0.115,
+    "total_r": 3.2,
+    "green": 5,
+    "months": 10,
+    "worst_month": -1.6
+   },
+   "after_2025": {
+    "trades": 63,
+    "win": 0.651,
+    "avg_r": 0.222,
+    "total_r": 14.0,
+    "green": 16,
+    "months": 21,
+    "worst_month": -0.5
+   },
+   "by_year": {
+    "2022": 0.3,
+    "2023": 1.7,
+    "2024": 3.2,
+    "2025": 8.3,
+    "2026": 5.7
+   },
+   "live": true,
+   "ring": true,
+   "held": true
+  },
+  {
+   "code": "QB",
+   "name": "Quiet day breakout: H4 with it",
+   "tier": "promising",
+   "base": "Quiet day breakout",
+   "bases": [
+    "Quiet day breakout"
+   ],
+   "filters": [
+    "h4_with"
+   ],
+   "live_filters": [
+    "h4_with"
+   ],
+   "filter_words": [
+    "price beyond the H4 EMA50 on the trade's side"
+   ],
+   "when": "07:00 to 17:00 UK",
+   "rule": "Yesterday was the narrowest day of seven. An M15 close beyond its high or low.",
+   "exit": "Stop one of yesterday's ranges away, target 2R, out at 21:00 UK the next day.",
+   "before_2025": {
+    "trades": 54,
+    "win": 0.5,
+    "avg_r": 0.108,
+    "total_r": 5.9,
+    "green": 15,
+    "months": 24,
+    "worst_month": -2.1
+   },
+   "y2022_23": {
+    "trades": 29,
+    "win": 0.552,
+    "avg_r": 0.194,
+    "total_r": 5.6,
+    "green": 10,
+    "months": 14,
+    "worst_month": -2.1
+   },
+   "y2024": {
+    "trades": 25,
+    "win": 0.44,
+    "avg_r": 0.009,
+    "total_r": 0.2,
+    "green": 5,
+    "months": 10,
+    "worst_month": -2.0
+   },
+   "after_2025": {
+    "trades": 46,
+    "win": 0.543,
+    "avg_r": 0.386,
+    "total_r": 17.8,
+    "green": 12,
+    "months": 21,
+    "worst_month": -3.0
+   },
+   "by_year": {
+    "2022": 4.4,
+    "2023": 1.2,
+    "2024": 0.2,
+    "2025": 12.9,
+    "2026": 4.9
+   },
+   "live": true,
+   "ring": true,
+   "held": true
+  }
+ ],
+ "failed": [
+  {
+   "code": "EA",
+   "name": "EA strong trend: H4 with it",
+   "tier": "passed",
+   "base": "EA strong trend",
+   "bases": [
+    "Trend slot 15:30",
+    "Trend slot 16:30",
+    "Trend slot 18:00"
+   ],
+   "filters": [
+    "h4_with"
+   ],
+   "live_filters": [
+    "strong",
+    "not_fri",
+    "h4_with"
+   ],
+   "filter_words": [
+    "price beyond the H4 EMA50 on the trade's side"
+   ],
+   "when": "15:30, 16:30 and 18:00 UK",
+   "rule": "Enter with the daily trend at the bot's own three entry times.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 355,
+    "win": 0.501,
+    "avg_r": 0.319,
+    "total_r": 113.2,
+    "green": 12,
+    "months": 20,
+    "worst_month": -6.7
+   },
+   "y2022_23": {
+    "trades": 170,
+    "win": 0.494,
+    "avg_r": 0.221,
+    "total_r": 37.6,
+    "green": 6,
+    "months": 11,
+    "worst_month": -5.8
+   },
+   "y2024": {
+    "trades": 185,
+    "win": 0.508,
+    "avg_r": 0.409,
+    "total_r": 75.7,
+    "green": 6,
+    "months": 9,
+    "worst_month": -6.7
+   },
+   "after_2025": {
+    "trades": 431,
+    "win": 0.476,
+    "avg_r": 0.404,
+    "total_r": 174.2,
+    "green": 16,
+    "months": 21,
+    "worst_month": -12.2
+   },
+   "by_year": {
+    "2023": 37.6,
+    "2024": 75.7,
+    "2025": 131.6,
+    "2026": 42.6
+   },
+   "live": true,
+   "ring": false,
+   "held": true,
+   "why": "with the filter on, entries beat the rest by +0.58R and +0.42R before 2025, then by -0.02R after"
+  },
+  {
+   "code": "S11",
+   "name": "Lab S11: H1 model agrees",
+   "tier": "passed",
+   "base": "Lab S11",
+   "bases": [],
+   "filters": [
+    "model"
+   ],
+   "live_filters": [
+    "model"
+   ],
+   "filter_words": [
+    "the H1 model leans the trade's way by 0.05 or more"
+   ],
+   "when": null,
+   "rule": null,
+   "exit": null,
+   "before_2025": {
+    "trades": 122,
+    "win": 0.402,
+    "avg_r": 0.053,
+    "total_r": 6.5,
+    "green": 15,
+    "months": 29,
+    "worst_month": -6.1
+   },
+   "y2022_23": {
+    "trades": 86,
+    "win": 0.395,
+    "avg_r": 0.022,
+    "total_r": 1.9,
+    "green": 8,
+    "months": 17,
+    "worst_month": -6.1
+   },
+   "y2024": {
+    "trades": 36,
+    "win": 0.417,
+    "avg_r": 0.126,
+    "total_r": 4.5,
+    "green": 7,
+    "months": 12,
+    "worst_month": -2.4
+   },
+   "after_2025": {
+    "trades": 76,
+    "win": 0.368,
+    "avg_r": 0.026,
+    "total_r": 2.0,
+    "green": 8,
+    "months": 23,
+    "worst_month": -3.8
+   },
+   "by_year": {
+    "2022": 11.2,
+    "2023": -9.3,
+    "2024": 4.5,
+    "2025": 2.3,
+    "2026": -0.3
+   },
+   "live": false,
+   "ring": false,
+   "held": false,
+   "why": "with the filter on, entries beat the rest by +0.46R and +0.48R before 2025, then by +0.19R after"
+  },
+  {
+   "code": "S09",
+   "name": "Lab S09: after a day that closed with it",
+   "tier": "passed",
+   "base": "Lab S09",
+   "bases": [],
+   "filters": [
+    "yday_with"
+   ],
+   "live_filters": [
+    "yday_with"
+   ],
+   "filter_words": [
+    "yesterday closed in the trade's direction"
+   ],
+   "when": null,
+   "rule": null,
+   "exit": null,
+   "before_2025": {
+    "trades": 228,
+    "win": 0.417,
+    "avg_r": 0.086,
+    "total_r": 19.5,
+    "green": 18,
+    "months": 29,
+    "worst_month": -7.3
+   },
+   "y2022_23": {
+    "trades": 134,
+    "win": 0.433,
+    "avg_r": 0.117,
+    "total_r": 15.7,
+    "green": 11,
+    "months": 17,
+    "worst_month": -4.9
+   },
+   "y2024": {
+    "trades": 94,
+    "win": 0.394,
+    "avg_r": 0.04,
+    "total_r": 3.8,
+    "green": 7,
+    "months": 12,
+    "worst_month": -7.3
+   },
+   "after_2025": {
+    "trades": 162,
+    "win": 0.364,
+    "avg_r": -0.041,
+    "total_r": -6.6,
+    "green": 7,
+    "months": 22,
+    "worst_month": -8.0
+   },
+   "by_year": {
+    "2022": 2.7,
+    "2023": 13.1,
+    "2024": 3.8,
+    "2025": -7.3,
+    "2026": 0.8
+   },
+   "live": false,
+   "ring": false,
+   "held": false,
+   "why": "with the filter on, entries beat the rest by +0.38R and +0.22R before 2025, then by +0.04R after"
+  },
+  {
+   "code": "LB",
+   "name": "London breakout: M15 quiet",
+   "tier": "passed",
+   "base": "London breakout",
+   "bases": [
+    "London breakout"
+   ],
+   "filters": [
+    "m15_quiet"
+   ],
+   "live_filters": [
+    "m15_quiet"
+   ],
+   "filter_words": [
+    "M15 ATR under 0.8 times its one-day average"
+   ],
+   "when": "07:00 to 10:00 UK",
+   "rule": "An M15 close a quarter of an ATR outside the Asia range. Trade the break.",
+   "exit": "Stop 1.5 M15 ATRs, target 2R, out at 21:00 UK.",
+   "before_2025": {
+    "trades": 167,
+    "win": 0.401,
+    "avg_r": 0.077,
+    "total_r": 12.8,
+    "green": 18,
+    "months": 29,
+    "worst_month": -6.9
+   },
+   "y2022_23": {
+    "trades": 97,
+    "win": 0.361,
+    "avg_r": -0.059,
+    "total_r": -5.7,
+    "green": 10,
+    "months": 17,
+    "worst_month": -6.9
+   },
+   "y2024": {
+    "trades": 70,
+    "win": 0.457,
+    "avg_r": 0.265,
+    "total_r": 18.5,
+    "green": 8,
+    "months": 12,
+    "worst_month": -4.5
+   },
+   "after_2025": {
+    "trades": 60,
+    "win": 0.283,
+    "avg_r": -0.197,
+    "total_r": -11.8,
+    "green": 5,
+    "months": 20,
+    "worst_month": -4.1
+   },
+   "by_year": {
+    "2022": -2.5,
+    "2023": -3.2,
+    "2024": 18.5,
+    "2025": -4.1,
+    "2026": -7.7
+   },
+   "live": true,
+   "ring": true,
+   "held": false,
+   "why": "with the filter on, entries beat the rest by +0.24R and +0.55R before 2025, then by -0.21R after"
+  },
+  {
+   "code": "ON",
+   "name": "Overnight drift: low daily volatility",
+   "tier": "passed",
+   "base": "Overnight drift",
+   "bases": [
+    "Overnight drift"
+   ],
+   "filters": [
+    "vol_low"
+   ],
+   "live_filters": [
+    "vol_low"
+   ],
+   "filter_words": [
+    "daily ATR under 0.9 times its 60-day average"
+   ],
+   "when": "21:00 UK",
+   "rule": "Buy the 21:00 UK close.",
+   "exit": "Stop half a daily ATR, out at 07:15 UK.",
+   "before_2025": {
+    "trades": 177,
+    "win": 0.588,
+    "avg_r": 0.131,
+    "total_r": 23.2,
+    "green": 13,
+    "months": 16,
+    "worst_month": -1.8
+   },
+   "y2022_23": {
+    "trades": 111,
+    "win": 0.559,
+    "avg_r": 0.099,
+    "total_r": 11.0,
+    "green": 8,
+    "months": 9,
+    "worst_month": -1.8
+   },
+   "y2024": {
+    "trades": 66,
+    "win": 0.636,
+    "avg_r": 0.185,
+    "total_r": 12.2,
+    "green": 5,
+    "months": 7,
+    "worst_month": -1.0
+   },
+   "after_2025": {
+    "trades": 177,
+    "win": 0.435,
+    "avg_r": -0.016,
+    "total_r": -2.8,
+    "green": 7,
+    "months": 16,
+    "worst_month": -4.4
+   },
+   "by_year": {
+    "2022": 4.2,
+    "2023": 6.8,
+    "2024": 12.2,
+    "2025": 4.8,
+    "2026": -7.6
+   },
+   "live": true,
+   "ring": false,
+   "held": false,
+   "why": "it stopped making money after 2025"
+  }
+ ],
+ "weaker": [
+  {
+   "code": "BT",
+   "name": "Bot entry times: buys only",
+   "tier": "passed",
+   "base": "Bot entry times",
+   "bases": [
+    "Trend slot 15:30",
+    "Trend slot 16:30",
+    "Trend slot 18:00"
+   ],
+   "filters": [
+    "buy"
+   ],
+   "live_filters": [
+    "buy"
+   ],
+   "filter_words": [
+    "buys only"
+   ],
+   "when": "15:30, 16:30 and 18:00 UK",
+   "rule": "Enter with the daily trend at the bot's own three entry times.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 1266,
+    "win": 0.479,
+    "avg_r": 0.153,
+    "total_r": 193.5,
+    "green": 18,
+    "months": 27,
+    "worst_month": -22.1
+   },
+   "y2022_23": {
+    "trades": 594,
+    "win": 0.471,
+    "avg_r": 0.151,
+    "total_r": 89.5,
+    "green": 10,
+    "months": 15,
+    "worst_month": -8.1
+   },
+   "y2024": {
+    "trades": 672,
+    "win": 0.487,
+    "avg_r": 0.155,
+    "total_r": 104.0,
+    "green": 8,
+    "months": 12,
+    "worst_month": -22.1
+   },
+   "after_2025": {
+    "trades": 1012,
+    "win": 0.463,
+    "avg_r": 0.149,
+    "total_r": 151.0,
+    "green": 11,
+    "months": 19,
+    "worst_month": -23.8
+   },
+   "by_year": {
+    "2022": 14.2,
+    "2023": 75.3,
+    "2024": 104.0,
+    "2025": 149.7,
+    "2026": 1.3
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "T18",
+   "name": "Trend slot 18:00: Monday to Thursday",
+   "tier": "passed",
+   "base": "Trend slot 18:00",
+   "bases": [
+    "Trend slot 18:00"
+   ],
+   "filters": [
+    "not_fri"
+   ],
+   "live_filters": [
+    "not_fri"
+   ],
+   "filter_words": [
+    "Monday to Thursday"
+   ],
+   "when": "18:00 UK",
+   "rule": "Enter with the daily trend at 18:00 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 489,
+    "win": 0.425,
+    "avg_r": 0.127,
+    "total_r": 62.0,
+    "green": 18,
+    "months": 29,
+    "worst_month": -9.2
+   },
+   "y2022_23": {
+    "trades": 281,
+    "win": 0.438,
+    "avg_r": 0.117,
+    "total_r": 32.7,
+    "green": 11,
+    "months": 17,
+    "worst_month": -4.7
+   },
+   "y2024": {
+    "trades": 208,
+    "win": 0.409,
+    "avg_r": 0.141,
+    "total_r": 29.2,
+    "green": 7,
+    "months": 12,
+    "worst_month": -9.2
+   },
+   "after_2025": {
+    "trades": 379,
+    "win": 0.433,
+    "avg_r": 0.131,
+    "total_r": 49.7,
+    "green": 13,
+    "months": 22,
+    "worst_month": -12.6
+   },
+   "by_year": {
+    "2022": 11.0,
+    "2023": 21.8,
+    "2024": 29.2,
+    "2025": 47.6,
+    "2026": 2.1
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "T16",
+   "name": "Trend slot 16:30: Monday to Thursday",
+   "tier": "passed",
+   "base": "Trend slot 16:30",
+   "bases": [
+    "Trend slot 16:30"
+   ],
+   "filters": [
+    "not_fri"
+   ],
+   "live_filters": [
+    "not_fri"
+   ],
+   "filter_words": [
+    "Monday to Thursday"
+   ],
+   "when": "16:30 UK",
+   "rule": "Enter with the daily trend at 16:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 489,
+    "win": 0.479,
+    "avg_r": 0.153,
+    "total_r": 75.0,
+    "green": 19,
+    "months": 29,
+    "worst_month": -6.2
+   },
+   "y2022_23": {
+    "trades": 281,
+    "win": 0.466,
+    "avg_r": 0.157,
+    "total_r": 44.2,
+    "green": 12,
+    "months": 17,
+    "worst_month": -3.3
+   },
+   "y2024": {
+    "trades": 208,
+    "win": 0.495,
+    "avg_r": 0.148,
+    "total_r": 30.8,
+    "green": 7,
+    "months": 12,
+    "worst_month": -6.2
+   },
+   "after_2025": {
+    "trades": 380,
+    "win": 0.439,
+    "avg_r": 0.136,
+    "total_r": 51.7,
+    "green": 14,
+    "months": 23,
+    "worst_month": -13.2
+   },
+   "by_year": {
+    "2022": 11.5,
+    "2023": 32.8,
+    "2024": 30.8,
+    "2025": 45.4,
+    "2026": 6.4
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "T16",
+   "name": "Trend slot 16:30: buys only",
+   "tier": "passed",
+   "base": "Trend slot 16:30",
+   "bases": [
+    "Trend slot 16:30"
+   ],
+   "filters": [
+    "buy"
+   ],
+   "live_filters": [
+    "buy"
+   ],
+   "filter_words": [
+    "buys only"
+   ],
+   "when": "16:30 UK",
+   "rule": "Enter with the daily trend at 16:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 422,
+    "win": 0.524,
+    "avg_r": 0.187,
+    "total_r": 79.0,
+    "green": 19,
+    "months": 27,
+    "worst_month": -7.2
+   },
+   "y2022_23": {
+    "trades": 198,
+    "win": 0.51,
+    "avg_r": 0.213,
+    "total_r": 42.1,
+    "green": 10,
+    "months": 15,
+    "worst_month": -2.4
+   },
+   "y2024": {
+    "trades": 224,
+    "win": 0.536,
+    "avg_r": 0.165,
+    "total_r": 36.9,
+    "green": 9,
+    "months": 12,
+    "worst_month": -7.2
+   },
+   "after_2025": {
+    "trades": 338,
+    "win": 0.476,
+    "avg_r": 0.138,
+    "total_r": 46.6,
+    "green": 10,
+    "months": 19,
+    "worst_month": -7.5
+   },
+   "by_year": {
+    "2022": 8.2,
+    "2023": 33.9,
+    "2024": 36.9,
+    "2025": 42.7,
+    "2026": 3.9
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  },
+  {
+   "code": "T15",
+   "name": "Trend slot 15:30: strong daily trend, M15 RSI low, Monday to Thursday",
+   "tier": "passed",
+   "base": "Trend slot 15:30",
+   "bases": [
+    "Trend slot 15:30"
+   ],
+   "filters": [
+    "strong",
+    "rsi15_low",
+    "not_fri"
+   ],
+   "live_filters": [
+    "strong",
+    "rsi15_low",
+    "not_fri"
+   ],
+   "filter_words": [
+    "daily trend strength 1.75 or more on the trade's side",
+    "M15 RSI under 40 in the trade's direction",
+    "Monday to Thursday"
+   ],
+   "when": "15:30 UK",
+   "rule": "Enter with the daily trend at 15:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours.",
+   "before_2025": {
+    "trades": 57,
+    "win": 0.632,
+    "avg_r": 0.608,
+    "total_r": 34.7,
+    "green": 19,
+    "months": 23,
+    "worst_month": -2.1
+   },
+   "y2022_23": {
+    "trades": 28,
+    "win": 0.607,
+    "avg_r": 0.554,
+    "total_r": 15.5,
+    "green": 11,
+    "months": 14,
+    "worst_month": -2.1
+   },
+   "y2024": {
+    "trades": 29,
+    "win": 0.655,
+    "avg_r": 0.661,
+    "total_r": 19.2,
+    "green": 8,
+    "months": 9,
+    "worst_month": -1.0
+   },
+   "after_2025": {
+    "trades": 54,
+    "win": 0.481,
+    "avg_r": 0.224,
+    "total_r": 12.1,
+    "green": 11,
+    "months": 20,
+    "worst_month": -4.0
+   },
+   "by_year": {
+    "2022": 3.7,
+    "2023": 11.8,
+    "2024": 19.2,
+    "2025": 9.3,
+    "2026": 2.8
+   },
+   "live": true,
+   "ring": false,
+   "held": true
+  }
+ ],
+ "bases": {
+  "Overnight drift": {
+   "before_2025": {
+    "trades": 591,
+    "win": 0.545,
+    "avg_r": 0.056,
+    "total_r": 32.9,
+    "green": 19,
+    "months": 29,
+    "worst_month": -3.7
+   },
+   "after_2025": {
+    "trades": 458,
+    "win": 0.493,
+    "avg_r": 0.056,
+    "total_r": 25.8,
+    "green": 14,
+    "months": 23,
+    "worst_month": -6.1
+   },
+   "engine": true,
+   "code": "ON",
+   "when": "21:00 UK",
+   "rule": "Buy the 21:00 UK close.",
+   "exit": "Stop half a daily ATR, out at 07:15 UK."
+  },
+  "Asia sets London": {
+   "before_2025": {
+    "trades": 257,
+    "win": 0.471,
+    "avg_r": -0.035,
+    "total_r": -9.0,
+    "green": 10,
+    "months": 29,
+    "worst_month": -2.6
+   },
+   "after_2025": {
+    "trades": 254,
+    "win": 0.5,
+    "avg_r": 0.059,
+    "total_r": 14.9,
+    "green": 14,
+    "months": 23,
+    "worst_month": -3.9
+   },
+   "engine": true,
+   "code": "AL",
+   "when": "07:15 UK",
+   "rule": "Asia moved more than 0.2 daily ATRs. Trade the same way.",
+   "exit": "Stop half a daily ATR, out at 12:15 UK."
+  },
+  "Asia sweep reversal": {
+   "before_2025": {
+    "trades": 400,
+    "win": 0.28,
+    "avg_r": -0.342,
+    "total_r": -136.7,
+    "green": 3,
+    "months": 29,
+    "worst_month": -13.7
+   },
+   "after_2025": {
+    "trades": 258,
+    "win": 0.298,
+    "avg_r": -0.193,
+    "total_r": -49.7,
+    "green": 5,
+    "months": 23,
+    "worst_month": -8.8
+   },
+   "engine": true,
+   "code": "AS",
+   "when": "07:00 to 10:00 UK",
+   "rule": "London takes the Asia high or low and the M15 candle closes back inside. Trade back into the range.",
+   "exit": "Stop just past the sweep, target 2R, out at 21:00 UK."
+  },
+  "London breakout": {
+   "before_2025": {
+    "trades": 393,
+    "win": 0.326,
+    "avg_r": -0.137,
+    "total_r": -53.9,
+    "green": 9,
+    "months": 29,
+    "worst_month": -9.4
+   },
+   "after_2025": {
+    "trades": 240,
+    "win": 0.333,
+    "avg_r": -0.04,
+    "total_r": -9.7,
+    "green": 9,
+    "months": 23,
+    "worst_month": -8.3
+   },
+   "engine": true,
+   "code": "LB",
+   "when": "07:00 to 10:00 UK",
+   "rule": "An M15 close a quarter of an ATR outside the Asia range. Trade the break.",
+   "exit": "Stop 1.5 M15 ATRs, target 2R, out at 21:00 UK."
+  },
+  "Trend slot 08:00": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.261,
+    "avg_r": -0.132,
+    "total_r": -80.7,
+    "green": 11,
+    "months": 29,
+    "worst_month": -18.7
+   },
+   "after_2025": {
+    "trades": 473,
+    "win": 0.332,
+    "avg_r": 0.105,
+    "total_r": 49.5,
+    "green": 15,
+    "months": 23,
+    "worst_month": -12.7
+   },
+   "engine": true,
+   "code": "T08",
+   "when": "08:00 UK",
+   "rule": "Enter with the daily trend at 08:00 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "Displacement follow": {
+   "before_2025": {
+    "trades": 550,
+    "win": 0.349,
+    "avg_r": -0.135,
+    "total_r": -74.2,
+    "green": 11,
+    "months": 29,
+    "worst_month": -16.9
+   },
+   "after_2025": {
+    "trades": 410,
+    "win": 0.361,
+    "avg_r": 0.015,
+    "total_r": 6.0,
+    "green": 11,
+    "months": 23,
+    "worst_month": -11.8
+   },
+   "engine": true,
+   "code": "DF",
+   "when": "07:00 to 17:00 UK",
+   "rule": "An M15 candle at least twice the usual size that closes in its outer quarter. Trade its direction.",
+   "exit": "Stop at the candle's middle, target 2R, out at 21:00 UK."
+  },
+  "Trend slot 10:00": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.318,
+    "avg_r": -0.053,
+    "total_r": -32.4,
+    "green": 11,
+    "months": 29,
+    "worst_month": -11.9
+   },
+   "after_2025": {
+    "trades": 474,
+    "win": 0.34,
+    "avg_r": 0.058,
+    "total_r": 27.4,
+    "green": 13,
+    "months": 23,
+    "worst_month": -16.7
+   },
+   "engine": true,
+   "code": "T10",
+   "when": "10:00 UK",
+   "rule": "Enter with the daily trend at 10:00 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "London sweep in New York": {
+   "before_2025": {
+    "trades": 489,
+    "win": 0.391,
+    "avg_r": -0.078,
+    "total_r": -38.2,
+    "green": 10,
+    "months": 29,
+    "worst_month": -9.9
+   },
+   "after_2025": {
+    "trades": 348,
+    "win": 0.376,
+    "avg_r": -0.083,
+    "total_r": -28.8,
+    "green": 9,
+    "months": 22,
+    "worst_month": -14.4
+   },
+   "engine": true,
+   "code": "LS",
+   "when": "12:30 to 16:00 UK",
+   "rule": "New York takes the London high or low and closes back inside. Trade the reversal.",
+   "exit": "Stop just past the sweep, target 2R, out at 21:00 UK."
+  },
+  "Trend slot 13:30": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.31,
+    "avg_r": -0.07,
+    "total_r": -42.6,
+    "green": 15,
+    "months": 29,
+    "worst_month": -20.8
+   },
+   "after_2025": {
+    "trades": 474,
+    "win": 0.354,
+    "avg_r": 0.142,
+    "total_r": 67.1,
+    "green": 12,
+    "months": 23,
+    "worst_month": -9.8
+   },
+   "engine": true,
+   "code": "T13",
+   "when": "13:30 UK",
+   "rule": "Enter with the daily trend at 13:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "London sets New York": {
+   "before_2025": {
+    "trades": 126,
+    "win": 0.46,
+    "avg_r": -0.015,
+    "total_r": -1.8,
+    "green": 12,
+    "months": 29,
+    "worst_month": -4.0
+   },
+   "after_2025": {
+    "trades": 94,
+    "win": 0.532,
+    "avg_r": 0.158,
+    "total_r": 14.8,
+    "green": 12,
+    "months": 22,
+    "worst_month": -1.9
+   },
+   "engine": true,
+   "code": "LN",
+   "when": "13:45 UK",
+   "rule": "The London morning moved more than 0.3 daily ATRs. Trade the same way.",
+   "exit": "Stop half a daily ATR, out at 21:00 UK."
+  },
+  "Trend slot 15:30": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.449,
+    "avg_r": 0.048,
+    "total_r": 29.2,
+    "green": 15,
+    "months": 29,
+    "worst_month": -9.8
+   },
+   "after_2025": {
+    "trades": 473,
+    "win": 0.438,
+    "avg_r": 0.124,
+    "total_r": 58.4,
+    "green": 14,
+    "months": 23,
+    "worst_month": -14.3
+   },
+   "engine": true,
+   "code": "T15",
+   "when": "15:30 UK",
+   "rule": "Enter with the daily trend at 15:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "Trend slot 16:30": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.485,
+    "avg_r": 0.113,
+    "total_r": 68.7,
+    "green": 21,
+    "months": 29,
+    "worst_month": -7.8
+   },
+   "after_2025": {
+    "trades": 474,
+    "win": 0.458,
+    "avg_r": 0.123,
+    "total_r": 58.5,
+    "green": 14,
+    "months": 23,
+    "worst_month": -11.5
+   },
+   "engine": true,
+   "code": "T16",
+   "when": "16:30 UK",
+   "rule": "Enter with the daily trend at 16:30 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "Trend slot 18:00": {
+   "before_2025": {
+    "trades": 610,
+    "win": 0.426,
+    "avg_r": 0.083,
+    "total_r": 50.4,
+    "green": 16,
+    "months": 29,
+    "worst_month": -11.9
+   },
+   "after_2025": {
+    "trades": 472,
+    "win": 0.445,
+    "avg_r": 0.13,
+    "total_r": 61.5,
+    "green": 12,
+    "months": 22,
+    "worst_month": -12.3
+   },
+   "engine": true,
+   "code": "T18",
+   "when": "18:00 UK",
+   "rule": "Enter with the daily trend at 18:00 UK.",
+   "exit": "Stop 2.7 M15 ATRs, target 3R, out after 24 hours."
+  },
+  "Monday sets the week": {
+   "before_2025": {
+    "trades": 62,
+    "win": 0.5,
+    "avg_r": 0.158,
+    "total_r": 9.8,
+    "green": 16,
+    "months": 29,
+    "worst_month": -2.2
+   },
+   "after_2025": {
+    "trades": 66,
+    "win": 0.485,
+    "avg_r": -0.125,
+    "total_r": -8.2,
+    "green": 10,
+    "months": 22,
+    "worst_month": -3.6
+   },
+   "engine": true,
+   "code": "MW",
+   "when": "Tuesday 07:15 UK",
+   "rule": "Monday moved more than 0.3 daily ATRs. Trade the same way.",
+   "exit": "Stop 1.5 daily ATRs, out Friday 21:00 UK."
+  },
+  "H1 EMA pullback": {
+   "before_2025": {
+    "trades": 314,
+    "win": 0.331,
+    "avg_r": -0.16,
+    "total_r": -50.3,
+    "green": 8,
+    "months": 29,
+    "worst_month": -9.8
+   },
+   "after_2025": {
+    "trades": 215,
+    "win": 0.312,
+    "avg_r": -0.175,
+    "total_r": -37.7,
+    "green": 6,
+    "months": 22,
+    "worst_month": -7.0
+   },
+   "engine": true,
+   "code": "EP",
+   "when": "07:00 to 17:00 UK",
+   "rule": "With the daily trend, price dips to the H1 EMA20 and the M15 candle closes back beyond it.",
+   "exit": "Stop 1.5 M15 ATRs, target 2R, out at 21:00 UK."
+  },
+  "RSI dip in trend": {
+   "before_2025": {
+    "trades": 269,
+    "win": 0.387,
+    "avg_r": -0.146,
+    "total_r": -39.3,
+    "green": 10,
+    "months": 29,
+    "worst_month": -8.3
+   },
+   "after_2025": {
+    "trades": 179,
+    "win": 0.419,
+    "avg_r": -0.014,
+    "total_r": -2.4,
+    "green": 11,
+    "months": 23,
+    "worst_month": -4.9
+   },
+   "engine": true,
+   "code": "RD",
+   "when": "07:00 to 17:00 UK",
+   "rule": "M15 RSI under 30 in a daily uptrend, or over 70 in a downtrend. Trade with the trend.",
+   "exit": "Stop 2 M15 ATRs, target 1.5R, out at 21:00 UK."
+  },
+  "New York opening range": {
+   "before_2025": {
+    "trades": 525,
+    "win": 0.457,
+    "avg_r": -0.002,
+    "total_r": -1.3,
+    "green": 15,
+    "months": 29,
+    "worst_month": -7.8
+   },
+   "after_2025": {
+    "trades": 409,
+    "win": 0.465,
+    "avg_r": 0.015,
+    "total_r": 6.3,
+    "green": 11,
+    "months": 23,
+    "worst_month": -8.8
+   },
+   "engine": true,
+   "code": "OR",
+   "when": "15:00 to 17:00 UK",
+   "rule": "An M15 close outside the 14:30 to 15:00 UK range. Trade the break.",
+   "exit": "Stop at the other side of the range, target 2R, out at 21:00 UK."
+  },
+  "Yesterday's extreme break": {
+   "before_2025": {
+    "trades": 374,
+    "win": 0.361,
+    "avg_r": -0.111,
+    "total_r": -41.4,
+    "green": 11,
+    "months": 29,
+    "worst_month": -9.5
+   },
+   "after_2025": {
+    "trades": 240,
+    "win": 0.383,
+    "avg_r": 0.07,
+    "total_r": 16.8,
+    "green": 9,
+    "months": 22,
+    "worst_month": -6.2
+   },
+   "engine": true,
+   "code": "YB",
+   "when": "07:00 to 17:00 UK",
+   "rule": "The first M15 close beyond yesterday's high or low. Trade the break.",
+   "exit": "Stop 1.5 M15 ATRs, target 2R, out at 21:00 UK."
+  },
+  "Previous day sweep": {
+   "before_2025": {
+    "trades": 284,
+    "win": 0.401,
+    "avg_r": -0.063,
+    "total_r": -18.0,
+    "green": 11,
+    "months": 29,
+    "worst_month": -10.5
+   },
+   "after_2025": {
+    "trades": 181,
+    "win": 0.403,
+    "avg_r": -0.03,
+    "total_r": -5.4,
+    "green": 13,
+    "months": 23,
+    "worst_month": -7.3
+   },
+   "engine": true,
+   "code": "PS",
+   "when": "12:30 to 16:00 UK",
+   "rule": "Price takes yesterday's high or low and the M15 candle closes back inside. Trade the reversal.",
+   "exit": "Stop just past the sweep, target 2R, out at 21:00 UK."
+  },
+  "Trend day into the close": {
+   "before_2025": {
+    "trades": 110,
+    "win": 0.527,
+    "avg_r": 0.07,
+    "total_r": 7.7,
+    "green": 15,
+    "months": 29,
+    "worst_month": -2.0
+   },
+   "after_2025": {
+    "trades": 86,
+    "win": 0.547,
+    "avg_r": 0.126,
+    "total_r": 10.8,
+    "green": 11,
+    "months": 22,
+    "worst_month": -2.1
+   },
+   "engine": true,
+   "code": "TD",
+   "when": "16:15 UK",
+   "rule": "Gold is more than 0.7 daily ATRs from the day's open and in the outer fifth of the day's range. Trade that way.",
+   "exit": "Stop 0.4 daily ATRs, out at 21:00 UK."
+  },
+  "Two-day pullback": {
+   "before_2025": {
+    "trades": 56,
+    "win": 0.607,
+    "avg_r": 0.08,
+    "total_r": 4.5,
+    "green": 14,
+    "months": 27,
+    "worst_month": -2.0
+   },
+   "after_2025": {
+    "trades": 39,
+    "win": 0.59,
+    "avg_r": 0.095,
+    "total_r": 3.7,
+    "green": 12,
+    "months": 21,
+    "worst_month": -1.5
+   },
+   "engine": true,
+   "code": "DP",
+   "when": "21:00 UK",
+   "rule": "Two daily closes in a row against the daily EMA trend. Trade with the trend.",
+   "exit": "Stop 1.5 daily ATRs. Out on the first daily close beyond the previous day's extreme, or after 5 days."
+  },
+  "Strong close follow-through": {
+   "before_2025": {
+    "trades": 122,
+    "win": 0.475,
+    "avg_r": 0.032,
+    "total_r": 3.9,
+    "green": 15,
+    "months": 29,
+    "worst_month": -2.3
+   },
+   "after_2025": {
+    "trades": 97,
+    "win": 0.546,
+    "avg_r": 0.092,
+    "total_r": 9.0,
+    "green": 10,
+    "months": 22,
+    "worst_month": -1.0
+   },
+   "engine": true,
+   "code": "SC",
+   "when": "21:00 UK",
+   "rule": "A day bigger than one daily ATR that closes in the outer 15% of its range. Trade that way.",
+   "exit": "Stop one daily ATR, out at 21:00 UK the next day."
+  },
+  "Inside day breakout": {
+   "before_2025": {
+    "trades": 89,
+    "win": 0.461,
+    "avg_r": -0.032,
+    "total_r": -2.8,
+    "green": 12,
+    "months": 28,
+    "worst_month": -2.5
+   },
+   "after_2025": {
+    "trades": 62,
+    "win": 0.645,
+    "avg_r": 0.176,
+    "total_r": 10.9,
+    "green": 12,
+    "months": 20,
+    "worst_month": -2.5
+   },
+   "engine": true,
+   "code": "ID",
+   "when": "07:00 to 17:00 UK",
+   "rule": "Yesterday sat inside the day before. An M15 close beyond yesterday's high or low.",
+   "exit": "Stop at the middle of yesterday's range, target 2R, out at 21:00 UK."
+  },
+  "20-day breakout swing": {
+   "before_2025": {
+    "trades": 31,
+    "win": 0.452,
+    "avg_r": 0.026,
+    "total_r": 0.8,
+    "green": 12,
+    "months": 26,
+    "worst_month": -1.4
+   },
+   "after_2025": {
+    "trades": 26,
+    "win": 0.462,
+    "avg_r": 0.34,
+    "total_r": 8.8,
+    "green": 8,
+    "months": 16,
+    "worst_month": -2.0
+   },
+   "engine": true,
+   "code": "BO",
+   "when": "21:00 UK",
+   "rule": "The day closes beyond the 20-day high or low. Trade the break.",
+   "exit": "Stop 2 daily ATRs. Out on a daily close back through the 10-day extreme, or after 10 days."
+  },
+  "Quiet day breakout": {
+   "before_2025": {
+    "trades": 78,
+    "win": 0.449,
+    "avg_r": 0.018,
+    "total_r": 1.4,
+    "green": 12,
+    "months": 28,
+    "worst_month": -3.1
+   },
+   "after_2025": {
+    "trades": 60,
+    "win": 0.467,
+    "avg_r": 0.137,
+    "total_r": 8.2,
+    "green": 10,
+    "months": 21,
+    "worst_month": -3.4
+   },
+   "engine": true,
+   "code": "QB",
+   "when": "07:00 to 17:00 UK",
+   "rule": "Yesterday was the narrowest day of seven. An M15 close beyond its high or low.",
+   "exit": "Stop one of yesterday's ranges away, target 2R, out at 21:00 UK the next day."
+  },
+  "Bot entry times": {
+   "before_2025": {
+    "trades": 1830,
+    "win": 0.454,
+    "avg_r": 0.081,
+    "total_r": 148.2,
+    "green": 16,
+    "months": 29,
+    "worst_month": -29.5
+   },
+   "after_2025": {
+    "trades": 1419,
+    "win": 0.447,
+    "avg_r": 0.126,
+    "total_r": 178.4,
+    "green": 15,
+    "months": 23,
+    "worst_month": -38.0
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "EA strong trend": {
+   "before_2025": {
+    "trades": 446,
+    "win": 0.464,
+    "avg_r": 0.221,
+    "total_r": 98.6,
+    "green": 10,
+    "months": 21,
+    "worst_month": -7.1
+   },
+   "after_2025": {
+    "trades": 495,
+    "win": 0.501,
+    "avg_r": 0.407,
+    "total_r": 201.4,
+    "green": 17,
+    "months": 21,
+    "worst_month": -5.5
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "EA cascade sell": {
+   "before_2025": {
+    "trades": 59,
+    "win": 0.339,
+    "avg_r": -0.083,
+    "total_r": -4.9,
+    "green": 9,
+    "months": 21,
+    "worst_month": -3.9
+   },
+   "after_2025": {
+    "trades": 63,
+    "win": 0.46,
+    "avg_r": 0.329,
+    "total_r": 20.7,
+    "green": 10,
+    "months": 20,
+    "worst_month": -5.5
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "EA New York FVG": {
+   "before_2025": {
+    "trades": 3,
+    "win": 0.667,
+    "avg_r": 1.579,
+    "total_r": 4.7,
+    "green": 1,
+    "months": 1,
+    "worst_month": 4.7
+   },
+   "after_2025": {
+    "trades": 138,
+    "win": 0.391,
+    "avg_r": 0.358,
+    "total_r": 49.4,
+    "green": 13,
+    "months": 22,
+    "worst_month": -4.3
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S11": {
+   "before_2025": {
+    "trades": 381,
+    "win": 0.297,
+    "avg_r": -0.257,
+    "total_r": -98.1,
+    "green": 6,
+    "months": 29,
+    "worst_month": -13.4
+   },
+   "after_2025": {
+    "trades": 275,
+    "win": 0.331,
+    "avg_r": -0.11,
+    "total_r": -30.1,
+    "green": 9,
+    "months": 23,
+    "worst_month": -9.1
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S06": {
+   "before_2025": {
+    "trades": 824,
+    "win": 0.323,
+    "avg_r": -0.069,
+    "total_r": -57.2,
+    "green": 12,
+    "months": 29,
+    "worst_month": -17.2
+   },
+   "after_2025": {
+    "trades": 601,
+    "win": 0.328,
+    "avg_r": -0.055,
+    "total_r": -33.2,
+    "green": 8,
+    "months": 23,
+    "worst_month": -12.6
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S21": {
+   "before_2025": {
+    "trades": 730,
+    "win": 0.353,
+    "avg_r": -0.056,
+    "total_r": -40.6,
+    "green": 15,
+    "months": 29,
+    "worst_month": -17.9
+   },
+   "after_2025": {
+    "trades": 481,
+    "win": 0.333,
+    "avg_r": -0.063,
+    "total_r": -30.2,
+    "green": 7,
+    "months": 23,
+    "worst_month": -10.0
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S23": {
+   "before_2025": {
+    "trades": 269,
+    "win": 0.387,
+    "avg_r": -0.119,
+    "total_r": -32.1,
+    "green": 14,
+    "months": 29,
+    "worst_month": -8.2
+   },
+   "after_2025": {
+    "trades": 195,
+    "win": 0.354,
+    "avg_r": -0.154,
+    "total_r": -30.1,
+    "green": 9,
+    "months": 22,
+    "worst_month": -8.4
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S08": {
+   "before_2025": {
+    "trades": 186,
+    "win": 0.339,
+    "avg_r": -0.05,
+    "total_r": -9.3,
+    "green": 11,
+    "months": 29,
+    "worst_month": -5.3
+   },
+   "after_2025": {
+    "trades": 127,
+    "win": 0.339,
+    "avg_r": -0.111,
+    "total_r": -14.1,
+    "green": 9,
+    "months": 23,
+    "worst_month": -6.0
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S03": {
+   "before_2025": {
+    "trades": 215,
+    "win": 0.293,
+    "avg_r": -0.209,
+    "total_r": -44.9,
+    "green": 7,
+    "months": 29,
+    "worst_month": -7.6
+   },
+   "after_2025": {
+    "trades": 143,
+    "win": 0.378,
+    "avg_r": 0.006,
+    "total_r": 0.9,
+    "green": 9,
+    "months": 22,
+    "worst_month": -6.4
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S20": {
+   "before_2025": {
+    "trades": 330,
+    "win": 0.348,
+    "avg_r": -0.115,
+    "total_r": -37.9,
+    "green": 12,
+    "months": 29,
+    "worst_month": -10.5
+   },
+   "after_2025": {
+    "trades": 188,
+    "win": 0.388,
+    "avg_r": 0.007,
+    "total_r": 1.4,
+    "green": 11,
+    "months": 22,
+    "worst_month": -10.1
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S16": {
+   "before_2025": {
+    "trades": 755,
+    "win": 0.605,
+    "avg_r": -0.039,
+    "total_r": -29.5,
+    "green": 12,
+    "months": 29,
+    "worst_month": -7.9
+   },
+   "after_2025": {
+    "trades": 566,
+    "win": 0.643,
+    "avg_r": -0.013,
+    "total_r": -7.2,
+    "green": 11,
+    "months": 23,
+    "worst_month": -5.8
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S25": {
+   "before_2025": {
+    "trades": 205,
+    "win": 0.356,
+    "avg_r": -0.025,
+    "total_r": -5.1,
+    "green": 15,
+    "months": 29,
+    "worst_month": -5.1
+   },
+   "after_2025": {
+    "trades": 338,
+    "win": 0.32,
+    "avg_r": -0.124,
+    "total_r": -42.0,
+    "green": 8,
+    "months": 23,
+    "worst_month": -9.9
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S09": {
+   "before_2025": {
+    "trades": 467,
+    "win": 0.366,
+    "avg_r": -0.078,
+    "total_r": -36.2,
+    "green": 11,
+    "months": 29,
+    "worst_month": -9.6
+   },
+   "after_2025": {
+    "trades": 319,
+    "win": 0.361,
+    "avg_r": -0.062,
+    "total_r": -19.9,
+    "green": 9,
+    "months": 22,
+    "worst_month": -9.0
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S05": {
+   "before_2025": {
+    "trades": 545,
+    "win": 0.349,
+    "avg_r": -0.079,
+    "total_r": -43.2,
+    "green": 12,
+    "months": 29,
+    "worst_month": -15.8
+   },
+   "after_2025": {
+    "trades": 369,
+    "win": 0.369,
+    "avg_r": 0.034,
+    "total_r": 12.4,
+    "green": 13,
+    "months": 23,
+    "worst_month": -6.2
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S18": {
+   "before_2025": {
+    "trades": 434,
+    "win": 0.343,
+    "avg_r": -0.144,
+    "total_r": -62.6,
+    "green": 6,
+    "months": 29,
+    "worst_month": -8.3
+   },
+   "after_2025": {
+    "trades": 290,
+    "win": 0.366,
+    "avg_r": -0.037,
+    "total_r": -10.6,
+    "green": 10,
+    "months": 23,
+    "worst_month": -9.3
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S07": {
+   "before_2025": {
+    "trades": 351,
+    "win": 0.43,
+    "avg_r": 0.071,
+    "total_r": 24.9,
+    "green": 18,
+    "months": 29,
+    "worst_month": -5.3
+   },
+   "after_2025": {
+    "trades": 211,
+    "win": 0.384,
+    "avg_r": -0.086,
+    "total_r": -18.1,
+    "green": 11,
+    "months": 22,
+    "worst_month": -5.4
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S17": {
+   "before_2025": {
+    "trades": 221,
+    "win": 0.421,
+    "avg_r": -0.049,
+    "total_r": -10.9,
+    "green": 16,
+    "months": 29,
+    "worst_month": -8.0
+   },
+   "after_2025": {
+    "trades": 199,
+    "win": 0.377,
+    "avg_r": -0.079,
+    "total_r": -15.7,
+    "green": 9,
+    "months": 22,
+    "worst_month": -6.5
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S01": {
+   "before_2025": {
+    "trades": 87,
+    "win": 0.276,
+    "avg_r": -0.258,
+    "total_r": -22.5,
+    "green": 9,
+    "months": 28,
+    "worst_month": -6.4
+   },
+   "after_2025": {
+    "trades": 42,
+    "win": 0.405,
+    "avg_r": 0.081,
+    "total_r": 3.4,
+    "green": 12,
+    "months": 19,
+    "worst_month": -5.3
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S22": {
+   "before_2025": {
+    "trades": 306,
+    "win": 0.359,
+    "avg_r": -0.009,
+    "total_r": -2.9,
+    "green": 16,
+    "months": 29,
+    "worst_month": -10.3
+   },
+   "after_2025": {
+    "trades": 227,
+    "win": 0.361,
+    "avg_r": -0.007,
+    "total_r": -1.7,
+    "green": 11,
+    "months": 23,
+    "worst_month": -6.8
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S14": {
+   "before_2025": {
+    "trades": 451,
+    "win": 0.341,
+    "avg_r": -0.066,
+    "total_r": -29.7,
+    "green": 10,
+    "months": 29,
+    "worst_month": -13.2
+   },
+   "after_2025": {
+    "trades": 289,
+    "win": 0.46,
+    "avg_r": 0.153,
+    "total_r": 44.1,
+    "green": 15,
+    "months": 23,
+    "worst_month": -4.6
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S12": {
+   "before_2025": {
+    "trades": 448,
+    "win": 0.326,
+    "avg_r": -0.138,
+    "total_r": -61.8,
+    "green": 8,
+    "months": 29,
+    "worst_month": -13.8
+   },
+   "after_2025": {
+    "trades": 300,
+    "win": 0.28,
+    "avg_r": -0.238,
+    "total_r": -71.5,
+    "green": 4,
+    "months": 23,
+    "worst_month": -13.5
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S04": {
+   "before_2025": {
+    "trades": 85,
+    "win": 0.365,
+    "avg_r": 0.01,
+    "total_r": 0.9,
+    "green": 11,
+    "months": 29,
+    "worst_month": -6.4
+   },
+   "after_2025": {
+    "trades": 53,
+    "win": 0.377,
+    "avg_r": 0.047,
+    "total_r": 2.5,
+    "green": 10,
+    "months": 21,
+    "worst_month": -3.1
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S13": {
+   "before_2025": {
+    "trades": 54,
+    "win": 0.259,
+    "avg_r": -0.366,
+    "total_r": -19.8,
+    "green": 9,
+    "months": 27,
+    "worst_month": -3.4
+   },
+   "after_2025": {
+    "trades": 45,
+    "win": 0.222,
+    "avg_r": -0.445,
+    "total_r": -20.0,
+    "green": 4,
+    "months": 18,
+    "worst_month": -4.3
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  },
+  "Lab S10": {
+   "before_2025": {
+    "trades": 17,
+    "win": 0.529,
+    "avg_r": 0.1,
+    "total_r": 1.7,
+    "green": 9,
+    "months": 13,
+    "worst_month": -1.1
+   },
+   "after_2025": {
+    "trades": 16,
+    "win": 0.562,
+    "avg_r": -0.047,
+    "total_r": -0.8,
+    "green": 6,
+    "months": 11,
+    "worst_month": -1.1
+   },
+   "engine": false,
+   "code": null,
+   "when": null,
+   "rule": null,
+   "exit": null
+  }
+ },
+ "effects": [
+  {
+   "key": "emas",
+   "words": "daily close and EMA20 both beyond the EMA50 on the trade's side",
+   "before": {
+    "on": -0.011,
+    "off": -0.114,
+    "n_on": 5701,
+    "t": 3.8
+   },
+   "after": {
+    "on": 0.102,
+    "off": -0.087,
+    "n_on": 4696,
+    "t": 5.7
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "h4_with",
+   "words": "price beyond the H4 EMA50 on the trade's side",
+   "before": {
+    "on": -0.006,
+    "off": -0.122,
+    "n_on": 5667,
+    "t": 4.2
+   },
+   "after": {
+    "on": 0.1,
+    "off": -0.049,
+    "n_on": 4288,
+    "t": 4.5
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "trend1",
+   "words": "daily trend strength 1.0 or more on the trade's side",
+   "before": {
+    "on": -0.016,
+    "off": -0.083,
+    "n_on": 4685,
+    "t": 2.5
+   },
+   "after": {
+    "on": 0.118,
+    "off": -0.059,
+    "n_on": 3978,
+    "t": 5.6
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "with",
+   "words": "daily trend strength 0.5 or more on the trade's side",
+   "before": {
+    "on": -0.027,
+    "off": -0.081,
+    "n_on": 5577,
+    "t": 2.0
+   },
+   "after": {
+    "on": 0.11,
+    "off": -0.093,
+    "n_on": 4565,
+    "t": 6.1
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "beyond_yday",
+   "words": "price already beyond yesterday's extreme on the trade's side",
+   "before": {
+    "on": -0.008,
+    "off": -0.059,
+    "n_on": 2028,
+    "t": 1.6
+   },
+   "after": {
+    "on": 0.19,
+    "off": -0.006,
+    "n_on": 1806,
+    "t": 5.3
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "m15_busy",
+   "words": "M15 ATR above 1.2 times its one-day average",
+   "before": {
+    "on": 0.029,
+    "off": -0.094,
+    "n_on": 3333,
+    "t": 4.6
+   },
+   "after": {
+    "on": 0.099,
+    "off": 0.025,
+    "n_on": 2034,
+    "t": 2.2
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "buy",
+   "words": "buys only",
+   "before": {
+    "on": 0.005,
+    "off": -0.137,
+    "n_on": 5543,
+    "t": 5.2
+   },
+   "after": {
+    "on": 0.066,
+    "off": 0.015,
+    "n_on": 4270,
+    "t": 1.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "day_with",
+   "words": "today already 0.3 daily ATRs in the trade's direction",
+   "before": {
+    "on": 0.024,
+    "off": -0.072,
+    "n_on": 2275,
+    "t": 3.3
+   },
+   "after": {
+    "on": 0.121,
+    "off": 0.013,
+    "n_on": 2162,
+    "t": 3.2
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "dear",
+   "words": "entry in the dearer half of today's range for that side",
+   "before": {
+    "on": -0.023,
+    "off": -0.078,
+    "n_on": 4895,
+    "t": 2.0
+   },
+   "after": {
+    "on": 0.108,
+    "off": -0.032,
+    "n_on": 3776,
+    "t": 4.3
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "strong",
+   "words": "daily trend strength 1.75 or more on the trade's side",
+   "before": {
+    "on": -0.005,
+    "off": -0.072,
+    "n_on": 3283,
+    "t": 2.4
+   },
+   "after": {
+    "on": 0.117,
+    "off": -0.005,
+    "n_on": 2879,
+    "t": 3.7
+   },
+   "verdict": "helps in both periods"
+  },
+  {
+   "key": "h1rsi_mid",
+   "words": "H1 RSI between 50 and 70 in the trade's direction",
+   "before": {
+    "on": 0.005,
+    "off": -0.093,
+    "n_on": 4117,
+    "t": 3.6
+   },
+   "after": {
+    "on": 0.073,
+    "off": 0.025,
+    "n_on": 3169,
+    "t": 1.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "h1_with",
+   "words": "H1 price and EMA20 both beyond the H1 EMA50 on the trade's side",
+   "before": {
+    "on": -0.03,
+    "off": -0.065,
+    "n_on": 4423,
+    "t": 1.3
+   },
+   "after": {
+    "on": 0.103,
+    "off": -0.011,
+    "n_on": 3428,
+    "t": 3.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "near_extreme",
+   "words": "within one daily ATR of the 20-day extreme on the trade's side",
+   "before": {
+    "on": -0.025,
+    "off": -0.06,
+    "n_on": 3258,
+    "t": 1.3
+   },
+   "after": {
+    "on": 0.118,
+    "off": 0.005,
+    "n_on": 2499,
+    "t": 3.3
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "week_with",
+   "words": "price is beyond this week's open on the trade's side",
+   "before": {
+    "on": -0.035,
+    "off": -0.065,
+    "n_on": 5244,
+    "t": 1.1
+   },
+   "after": {
+    "on": 0.088,
+    "off": -0.016,
+    "n_on": 4051,
+    "t": 3.2
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "vol_high",
+   "words": "daily ATR above 1.1 times its 60-day average",
+   "before": {
+    "on": -0.013,
+    "off": -0.06,
+    "n_on": 2333,
+    "t": 1.5
+   },
+   "after": {
+    "on": 0.103,
+    "off": 0.022,
+    "n_on": 2111,
+    "t": 2.3
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "h1rsi_hot",
+   "words": "H1 RSI above 70 in the trade's direction",
+   "before": {
+    "on": -0.038,
+    "off": -0.048,
+    "n_on": 715,
+    "t": 0.2
+   },
+   "after": {
+    "on": 0.193,
+    "off": 0.032,
+    "n_on": 650,
+    "t": 3.1
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "model",
+   "words": "the H1 model leans the trade's way by 0.05 or more",
+   "before": {
+    "on": -0.046,
+    "off": -0.047,
+    "n_on": 2585,
+    "t": 0.0
+   },
+   "after": {
+    "on": 0.128,
+    "off": 0.014,
+    "n_on": 1953,
+    "t": 3.3
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "not_fri",
+   "words": "Monday to Thursday",
+   "before": {
+    "on": -0.031,
+    "off": -0.113,
+    "n_on": 7014,
+    "t": 2.6
+   },
+   "after": {
+    "on": 0.048,
+    "off": 0.047,
+    "n_on": 5274,
+    "t": 0.0
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "model_strong",
+   "words": "the H1 model leans the trade's way by 0.10 or more",
+   "before": {
+    "on": -0.095,
+    "off": -0.038,
+    "n_on": 1368,
+    "t": -1.5
+   },
+   "after": {
+    "on": 0.195,
+    "off": 0.022,
+    "n_on": 981,
+    "t": 3.8
+   },
+   "verdict": "flipped between periods"
+  },
+  {
+   "key": "rsi15_high",
+   "words": "M15 RSI above 60 in the trade's direction",
+   "before": {
+    "on": -0.055,
+    "off": -0.043,
+    "n_on": 2964,
+    "t": -0.4
+   },
+   "after": {
+    "on": 0.104,
+    "off": 0.02,
+    "n_on": 2175,
+    "t": 2.5
+   },
+   "verdict": "flipped between periods"
+  },
+  {
+   "key": "small_day",
+   "words": "the last finished day was under 0.7 daily ATRs",
+   "before": {
+    "on": -0.049,
+    "off": -0.047,
+    "n_on": 2179,
+    "t": -0.1
+   },
+   "after": {
+    "on": 0.095,
+    "off": 0.034,
+    "n_on": 1531,
+    "t": 1.6
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "yday_with",
+   "words": "yesterday closed in the trade's direction",
+   "before": {
+    "on": -0.065,
+    "off": -0.024,
+    "n_on": 4978,
+    "t": -1.5
+   },
+   "after": {
+    "on": 0.072,
+    "off": 0.017,
+    "n_on": 3740,
+    "t": 1.7
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "yday_against",
+   "words": "yesterday closed against the trade",
+   "before": {
+    "on": -0.024,
+    "off": -0.065,
+    "n_on": 3802,
+    "t": 1.5
+   },
+   "after": {
+    "on": 0.017,
+    "off": 0.072,
+    "n_on": 2822,
+    "t": -1.7
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "vol_low",
+   "words": "daily ATR under 0.9 times its 60-day average",
+   "before": {
+    "on": -0.062,
+    "off": -0.04,
+    "n_on": 2669,
+    "t": -0.7
+   },
+   "after": {
+    "on": 0.038,
+    "off": 0.055,
+    "n_on": 2513,
+    "t": -0.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "m15_quiet",
+   "words": "M15 ATR under 0.8 times its one-day average",
+   "before": {
+    "on": -0.105,
+    "off": -0.031,
+    "n_on": 1903,
+    "t": -2.2
+   },
+   "after": {
+    "on": 0.057,
+    "off": 0.046,
+    "n_on": 1323,
+    "t": 0.3
+   },
+   "verdict": "flipped between periods"
+  },
+  {
+   "key": "strong_close",
+   "words": "the last finished day closed in the outer 30% of its range on the trade's side",
+   "before": {
+    "on": -0.069,
+    "off": -0.034,
+    "n_on": 3224,
+    "t": -1.3
+   },
+   "after": {
+    "on": 0.027,
+    "off": 0.061,
+    "n_on": 2509,
+    "t": -1.0
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "inside_yday",
+   "words": "price inside yesterday's range",
+   "before": {
+    "on": -0.041,
+    "off": -0.059,
+    "n_on": 5777,
+    "t": 0.6
+   },
+   "after": {
+    "on": -0.007,
+    "off": 0.137,
+    "n_on": 4029,
+    "t": -4.3
+   },
+   "verdict": "flipped between periods"
+  },
+  {
+   "key": "day_against",
+   "words": "today 0.3 daily ATRs against the trade",
+   "before": {
+    "on": -0.094,
+    "off": -0.037,
+    "n_on": 1570,
+    "t": -1.8
+   },
+   "after": {
+    "on": -0.028,
+    "off": 0.068,
+    "n_on": 1360,
+    "t": -2.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "big_day",
+   "words": "the last finished day was bigger than one daily ATR",
+   "before": {
+    "on": -0.091,
+    "off": -0.018,
+    "n_on": 3555,
+    "t": -2.7
+   },
+   "after": {
+    "on": 0.015,
+    "off": 0.073,
+    "n_on": 2793,
+    "t": -1.8
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "h1_against",
+   "words": "H1 price on the wrong side of its EMA50",
+   "before": {
+    "on": -0.076,
+    "off": -0.028,
+    "n_on": 3456,
+    "t": -1.7
+   },
+   "after": {
+    "on": -0.011,
+    "off": 0.084,
+    "n_on": 2451,
+    "t": -2.9
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "rsi15_low",
+   "words": "M15 RSI under 40 in the trade's direction",
+   "before": {
+    "on": -0.107,
+    "off": -0.032,
+    "n_on": 1764,
+    "t": -2.2
+   },
+   "after": {
+    "on": -0.037,
+    "off": 0.067,
+    "n_on": 1165,
+    "t": -2.5
+   },
+   "verdict": "hurts in both periods"
+  },
+  {
+   "key": "against",
+   "words": "against the daily trend",
+   "before": {
+    "on": -0.087,
+    "off": -0.035,
+    "n_on": 2090,
+    "t": -1.8
+   },
+   "after": {
+    "on": -0.067,
+    "off": 0.081,
+    "n_on": 1459,
+    "t": -4.2
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "cheap",
+   "words": "entry in the cheaper half of today's range for that side",
+   "before": {
+    "on": -0.078,
+    "off": -0.023,
+    "n_on": 3885,
+    "t": -2.0
+   },
+   "after": {
+    "on": -0.032,
+    "off": 0.108,
+    "n_on": 2786,
+    "t": -4.3
+   },
+   "verdict": "hurts in both periods"
+  },
+  {
+   "key": "flat",
+   "words": "daily trend strength under 1 either way",
+   "before": {
+    "on": -0.089,
+    "off": -0.028,
+    "n_on": 2711,
+    "t": -2.1
+   },
+   "after": {
+    "on": -0.071,
+    "off": 0.082,
+    "n_on": 1462,
+    "t": -4.2
+   },
+   "verdict": "hurts in both periods"
+  },
+  {
+   "key": "sell",
+   "words": "sells only",
+   "before": {
+    "on": -0.137,
+    "off": 0.005,
+    "n_on": 3237,
+    "t": -5.2
+   },
+   "after": {
+    "on": 0.015,
+    "off": 0.066,
+    "n_on": 2292,
+    "t": -1.5
+   },
+   "verdict": "no reliable effect"
+  },
+  {
+   "key": "h1rsi_cool",
+   "words": "H1 RSI under 50 in the trade's direction",
+   "before": {
+    "on": -0.103,
+    "off": -0.002,
+    "n_on": 3948,
+    "t": -3.8
+   },
+   "after": {
+    "on": -0.015,
+    "off": 0.094,
+    "n_on": 2743,
+    "t": -3.4
+   },
+   "verdict": "hurts in both periods"
+  }
+ ]
+}
